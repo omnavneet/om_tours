@@ -1,6 +1,3 @@
-
-
-
 # 🌍 OM Tours — AI-Powered Travel Planner
 
 Plan smarter, travel better. **OM Tours** is an AI-powered travel planning platform that generates personalised travel itineraries based on your destination, budget, travel dates, and preferences.
@@ -18,9 +15,11 @@ The platform combines a modern web interface with an AI-powered backend to simpl
 
 ## 🎥 Project Demo
 
-[![OM Tours Demo](https://github.com/ABarpanda/om_tours/blob/main/public/Om-tours.mkv)](https://github.com/ABarpanda/om_tours/blob/main/public/Om-tours.mkv)
 
-<!-- Alternatively, embed a video hosted using GitHub's video attachment feature here. -->
+
+https://github.com/user-attachments/assets/93f9d234-eff5-48f9-a9ab-2a6fbc855313
+
+
 
 ## ✨ Overview
 
